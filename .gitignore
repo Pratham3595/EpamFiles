@@ -1,0 +1,54 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE and editor files
+**/.idea/
+**/.vscode/
+**/*.iml
+**/*.ipr
+**/*.iws
+
+# Logs and reports
+**/*.log
+**/logs/
+**/allure-results/
+**/surefire-reports/
+**/test-output/
+
+# Java / Maven / Gradle build outputs
+**/target/
+**/build/
+**/.gradle/
+
+# Node build artifacts
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Python artifacts and virtual environments
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.venv/
+**/venv/
+**/env/
+aws_syndicate_task/aws-syndicate/
+
+# Local syndicate state
+**/.syndicate
+**/.syndicate-config-*/
+
+# Local env files
+**/.env
+**/.env.*
+
+# Keep Gradle wrapper JARs in source control
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Backup copies of nested git metadata
+**/.git.backup/
+
+# Large local archive not suitable for GitHub push
+aws_syndicate_task/task13.zip

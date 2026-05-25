@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(CLAUDE.md)",
+      "Read(api-handler/**)",
+      "Read(autotests-backend/**)",
+      "Write(autotests-backend/**)",
+      "Read(travel-agency-frontend/**)",
+      "Read(.claude/**)",
+      "Read(.github/**)",
+      "Write(UI Agent/memory/**)"
+    ],
+    "deny": [
+      "Write(api-handler/**)",
+      "Write(travel-agency-frontend/**)",
+      "Write(.claude/**)",
+      "Write(.github/**)",
+      "Write(CLAUDE.md)"
+    ]
+  }
+}

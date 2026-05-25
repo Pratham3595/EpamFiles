@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"ask\",\"permissionDecisionReason\":\"Approval required before any file modification. List all files and explain changes, then wait for yes.\"}}'  ",
+        "timeout": 5
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "echo '{\"systemMessage\":\"File operation complete. Produce a Generation Report now: list every file changed, the action (Created/Modified/Deleted), and the reason. Include a Design Decisions section.\"}'",
+        "timeout": 5
+      }
+    ]
+  }
+}
